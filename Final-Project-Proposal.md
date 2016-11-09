@@ -1,7 +1,6 @@
 Final project:
 
-Create a house with curtains in processing and a blowing sensor connected with processing in arduino.
-The curtains are floating while audience blowing the sensor.
+Create a house with curtains in processing and a blowing sensor connected with processing in arduino.The curtains are floating while audience blowing the sensor.
 -----------------------------------------------------------------
 
 November 9-16 : learn cloth simulation library and finish the demo on processing.
