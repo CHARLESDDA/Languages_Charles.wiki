@@ -1,9 +1,14 @@
-Final project:
+Final project proposal:
 
-Create a house with curtains in processing and a blowing sensor connected with processing in arduino.The curtains are floating while audience blowing the sensor.
+Description: 吹牛
+
+“吹牛(chui niu)” is a Chinese word means boasting, bargging and showing off.
+It is interesting that the literal meaning of "吹牛" is blowing a cow. So I want to show the literal meaning of this behavior to indicate the meaning behind.
+
+"吹牛" will show a scene where a cow stands on a grassland on screen which connects to the blowing sensor. When audiences blow the sensor, the cow will inflate and float up in the air.  
 -----------------------------------------------------------------
 
-November 9-16 : learn cloth simulation library and finish the demo on processing.
+November 9-16 : learn curve and try to create the cow.
 
 November 16-30  : learn arduino tutorials and finish the blowing sensor.refine the first demo and connect the demo with arduino.
 
