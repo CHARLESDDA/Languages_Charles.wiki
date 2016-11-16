@@ -6,6 +6,8 @@ Description: 吹牛
 It is interesting that the literal meaning of "吹牛" is blowing a cow. So I want to show the literal meaning of this behavior to indicate the meaning behind.
 
 "吹牛" will show a scene where a cow stands on a grassland on screen which connects to the blowing sensor. When audiences blow the sensor, the cow will inflate and float up in the air.  
+
+
 -----------------------------------------------------------------
 
 November 9-16 : learn curve and try to create the cow.
