@@ -14,7 +14,7 @@ https://github.com/CHARLESDDA/Languages_Charles/blob/master/CelebrationNight_Cha
 
 **Image Documentation**
 
-
+![](https://eportfolio.pratt.edu/artefact/file/download.php?file=315622&embedded=1)
 
 **Evaluation**
 
