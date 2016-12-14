@@ -10,7 +10,7 @@ Users can control curtains by a mouse. When users left click on the curtain and 
  
 **Code**
 
-https://github.com/CHARLESDDA/Languages_Charles/tree/master/CelebrationNight_Charles
+https://github.com/CHARLESDDA/Languages_Charles/blob/master/CelebrationNight_Charles/CelebrationNight_Charles.pde
 
 **Image Documentation**
 
@@ -18,4 +18,4 @@ https://github.com/CHARLESDDA/Languages_Charles/tree/master/CelebrationNight_Cha
 
 **Evaluation**
 
-This is a screen-based artwork, I 
+This is a screen-based artwork, I really want to make a physical apartment and show more scenes by using projection. When users try to touch the real curtains and the digital scenes will be changed by physical sensors. The combination of digital programming and physical computing will be more interesting.
